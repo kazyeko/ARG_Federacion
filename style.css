@@ -1,0 +1,731 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+
+    background:
+        radial-gradient(
+            circle at top,
+            #202633 0%,
+            #111318 45%,
+            #08090c 100%
+        );
+
+    color: #eeeeee;
+
+    font-family: Arial, sans-serif;
+
+    min-height: 100vh;
+}
+
+
+/* BARRA SUPERIOR */
+
+.top-bar {
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 30px;
+
+    border-bottom: 1px solid #343943;
+
+    background: rgba(10, 11, 15, 0.9);
+}
+
+
+.logo {
+    font-size: 20px;
+
+    letter-spacing: 5px;
+
+    color: #d8d8d8;
+}
+
+
+.status {
+    font-size: 11px;
+
+    letter-spacing: 2px;
+
+    color: #9b9b9b;
+}
+
+
+/* CONTENEDOR */
+
+.container {
+    width: 90%;
+
+    max-width: 900px;
+
+    margin: auto;
+}
+
+
+/* PRESENTACIÓN */
+
+.welcome {
+    padding: 90px 0 50px;
+
+    text-align: center;
+}
+
+
+.small-text {
+    font-size: 11px;
+
+    letter-spacing: 4px;
+
+    color: #777d89;
+}
+
+
+h1 {
+    margin: 20px 0;
+
+    font-size: 38px;
+
+    letter-spacing: 6px;
+
+    color: #eeeeee;
+}
+
+
+.description {
+    color: #9297a2;
+
+    max-width: 500px;
+
+    margin: auto;
+
+    line-height: 1.7;
+}
+
+
+/* PANEL */
+
+.access-panel {
+    padding: 35px;
+
+    border: 1px solid #30343d;
+
+    background: rgba(17, 19, 24, 0.75);
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.35);
+}
+
+
+.access-panel h2 {
+    margin-top: 0;
+
+    font-size: 16px;
+
+    letter-spacing: 3px;
+}
+
+
+.access-panel p {
+    color: #858b96;
+}
+
+
+/* BOTONES */
+
+.menu {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 12px;
+
+    margin-top: 25px;
+}
+
+
+.menu-button {
+    padding: 20px;
+
+    border: 1px solid #363b45;
+
+    background: #15181e;
+
+    color: #bfc3ca;
+
+    text-decoration: none;
+
+    text-align: center;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    transition: 0.2s;
+}
+
+
+.menu-button:hover {
+    background: #20242c;
+
+    border-color: #737985;
+
+    color: white;
+}
+
+
+/* INFORMACIÓN */
+
+.system-info {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 12px;
+
+    margin-top: 20px;
+}
+
+
+.system-info div {
+    padding: 20px;
+
+    border: 1px solid #292d35;
+
+    background: rgba(12, 14, 18, 0.7);
+}
+
+
+.system-info span {
+    display: block;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    color: #676c76;
+}
+
+
+.system-info strong {
+    display: block;
+
+    margin-top: 8px;
+
+    font-size: 12px;
+
+    letter-spacing: 1px;
+
+    color: #c6c9ce;
+}
+
+
+/* PIE */
+
+footer {
+    padding: 50px 0;
+
+    text-align: center;
+
+    color: #4e535d;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+}
+
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    .top-bar {
+        padding: 0 18px;
+    }
+
+
+    .logo {
+        font-size: 15px;
+
+        letter-spacing: 3px;
+    }
+
+
+    h1 {
+        font-size: 25px;
+
+        letter-spacing: 3px;
+    }
+
+
+    .menu {
+        grid-template-columns: 1fr;
+    }
+
+
+    .system-info {
+        grid-template-columns: 1fr;
+    }
+
+}
+.secret-word {
+    color: #c9c9c9;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.secret-word:hover {
+    color: #ffffff;
+    text-shadow: 0 0 8px rgba(220, 220, 220, 0.6);
+}
+.secret-word {
+    color: #c9c9c9;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.secret-word:hover {
+    color: #ffffff;
+    text-shadow: 0 0 8px rgba(220, 220, 220, 0.6);
+}
+/* SECRETOS DEL ARG */
+
+.hidden-secret {
+    position: relative;
+
+    color: transparent;
+
+    text-decoration: none;
+
+    cursor: help;
+}
+
+
+.hidden-secret::after {
+    content: "¿culpable?";
+
+    position: absolute;
+
+    left: 5px;
+    bottom: 5px;
+
+    color: transparent;
+
+    white-space: nowrap;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    transition: 0.4s;
+}
+
+
+.hidden-secret:hover::after {
+    color: #8c8c8c;
+}
+/* PÁGINA ¿CULPABLE? */
+
+.culpable-page {
+
+    margin: 0;
+
+    min-height: 100vh;
+
+    background: #050505;
+
+    transition: background 1.5s ease;
+
+}
+
+
+.culpable-container {
+
+    min-height: 100vh;
+
+    display: fle;
+
+    justify-content: center;
+
+    align-items: center;
+
+}
+
+
+.culpable-text {
+
+    margin: 0;
+
+    font-size: 32px;
+
+    letter-spacing: 5px;
+
+    cursor: default;
+
+}
+
+
+.culpable-text span:first-child {
+
+    color: #9bdce8;
+
+}
+
+
+.culpable-text span:last-child {
+
+    color: #888888;
+
+}
+
+
+/* OSCURECIMIENTO */
+
+.culpable-page.fade-black {
+
+    background: #000000;
+
+}
+
+
+.culpable-page.fade-black .culpable-text {
+
+    opacity: 0;
+
+    transition: opacity 1.5s ease;
+
+}
+/* BRIGADA Z */
+
+.brigada-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 16px;
+
+    margin-bottom: 30px;
+
+}
+
+
+.member-card {
+
+    border: 1px solid #30343d;
+
+    background: rgba(17, 19, 24, 0.8);
+
+    min-height: 230px;
+
+    transition: 0.2s;
+
+}
+
+
+.member-card:hover {
+
+    border-color: #5b616c;
+
+    background: rgba(25, 28, 35, 0.9);
+
+}
+
+
+.member-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 14px 16px;
+
+    border-bottom: 1px solid #292d35;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+}
+
+
+.member-number {
+
+    color: #707681;
+
+}
+
+
+.member-status {
+
+    color: #858b96;
+
+}
+
+
+.member-info {
+
+    padding: 24px;
+
+}
+
+
+.member-info h2 {
+
+    margin: 0 0 8px;
+
+    font-size: 22px;
+
+    letter-spacing: 2px;
+
+    color: #dedede;
+
+}
+
+
+.member-role {
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    color: #6f7580;
+
+}
+
+
+.member-info p:last-child {
+
+    margin-top: 25px;
+
+    color: #9297a2;
+
+    line-height: 1.7;
+
+    font-size: 13px;
+
+}
+
+
+@media (max-width: 600px) {
+
+    .brigada-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+/* YEKO CELESTIAL */
+
+.yeko-card {
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(190, 235, 242, 0.16),
+            rgba(17, 19, 24, 0.9)
+        );
+
+    border-color: #9bdce8;
+
+}
+
+
+.yeko-card:hover {
+
+    border-color: #bcecf2;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(190, 235, 242, 0.22),
+            rgba(17, 19, 24, 0.9)
+        );
+
+}
+
+
+.yeko-card h2 {
+
+    color: #bcecf2;
+
+}
+
+
+.censored {
+
+    color: #686d75;
+
+    letter-spacing: 2px;
+
+}
+
+
+.member-location {
+
+    margin-top: 25px !important;
+
+    padding-top: 15px;
+
+    border-top: 1px solid rgba(155, 220, 232, 0.2);
+
+    font-size: 9px !important;
+
+    letter-spacing: 2px;
+
+    color: #777d89 !important;
+
+}
+/* MEMORIA DE YEKO */
+
+.memory-page {
+
+    margin: 0;
+
+    min-height: 100vh;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #d9f7fa 0%,
+            #c3edf2 55%,
+            #aee2e9 100%
+        );
+
+    color: #30434a;
+
+}
+
+
+.memory-container {
+
+    width: 90%;
+
+    max-width: 800px;
+
+    min-height: 100vh;
+
+    margin: auto;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+}
+
+
+.memory-header {
+
+    text-align: center;
+
+    margin-bottom: 45px;
+
+}
+
+
+.memory-classification {
+
+    font-size: 10px;
+
+    letter-spacing: 4px;
+
+    color: #6d949b;
+
+}
+
+
+.memory-header h1 {
+
+    margin: 15px 0;
+
+    color: #416d75;
+
+    letter-spacing: 5px;
+
+}
+
+
+.memory-header p:last-child {
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    color: #72949a;
+
+}
+
+
+.memory-document {
+
+    padding: 35px;
+
+    border: 1px solid rgba(70, 130, 140, 0.25);
+
+    background: rgba(255, 255, 255, 0.28);
+
+    box-shadow:
+        0 15px 40px rgba(60, 130, 140, 0.12);
+
+}
+
+
+.memory-document p {
+
+    line-height: 1.8;
+
+    color: #46636a;
+
+}
+
+
+.memory-counter {
+
+    margin-top: 35px;
+
+    text-align: center;
+
+    font-size: 18px;
+
+    letter-spacing: 4px;
+
+}
+
+
+.counter-blue {
+
+    color: #48bfd0;
+
+}
+
+
+.counter-pink {
+
+    color: #e99bb8;
+
+}
+
+
+@media (max-width: 600px) {
+
+    .memory-document {
+
+        padding: 22px;
+
+    }
+
+    .memory-document p {
+
+        font-size: 13px;
+
+    }
+
+}

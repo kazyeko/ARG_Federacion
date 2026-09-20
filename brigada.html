@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Brigada Z | Federación</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <header class="top-bar">
+
+        <div class="logo">
+            FEDERACIÓN
+        </div>
+
+        <div class="status">
+            ● SISTEMA ACTIVO
+        </div>
+
+    </header>
+
+
+    <main class="container">
+
+
+        <section class="welcome">
+
+            <p class="small-text">
+                DIVISIÓN OPERATIVA
+            </p>
+
+            <h1>BRIGADA Z</h1>
+
+            <p class="description">
+                Unidad especializada de operaciones de la Federación.
+            </p>
+
+        </section>
+
+
+        <section class="brigada-grid">
+
+
+            <!-- PERSONAJE 1 -->
+
+           <article class="member-card yeko-card">
+
+    <div class="member-header">
+
+        <span class="member-number">
+            Z-001
+        </span>
+
+        <span class="member-status">
+            ACTIVO
+        </span>
+
+    </div>
+
+
+    <div class="member-info">
+
+        <h2>
+            <span id="yeko-name">Yeko Celestial</span>
+        </h2>
+
+        <p class="member-role">
+            LÍDER DE BRIGADA Z
+        </p>
+
+        <p>
+            Yeko Celestial es actualmente el líder de la Brigada Z.
+            Su pasado es poco conocido debido a su negativa a hablar
+            sobre su vida anterior.
+        </p>
+
+        <p>
+            Antes de llegar a Utopía Center, vivió en un universo
+            retrofuturista. Se sabe que es hijo del Rey Celestial,
+            pareja de Kifty y hermano de Yeki.
+        </p>
+
+        <p>
+            Llegó a Utopía Center en el año 403X junto a Kifty.
+            Con el tiempo comenzó a conocer a quienes posteriormente
+            formarían parte de la Brigada Z.
+        </p>
+
+        <p>
+            Durante su historia, Yeko fue poseído por varios seres,
+            entre ellos:
+            <span class="censored">[CENSURADO]</span>,
+            <span class="censored">[CENSURADO]</span> y
+            <span class="censored">[CENSURADO]</span>.
+            Finalmente logró superar dichas situaciones.
+        </p>
+
+        <p class="member-location">
+            PARADERO: DESCONOCIDO
+        </p>
+
+    </div>
+
+           </article>
+
+
+
+            <!-- PERSONAJE 2 -->
+
+            <article class="member-card">
+
+                <div class="member-header">
+
+                    <span class="member-number">
+                        Z-002
+                    </span>
+
+                    <span class="member-status">
+                        ACTIVO
+                    </span>
+
+                </div>
+
+
+                <div class="member-info">
+
+                    <h2>PERSONAJE</h2>
+
+                    <p class="member-role">
+                        MIEMBRO DE BRIGADA Z
+                    </p>
+
+                    <p>
+                        Información biográfica pendiente de registro.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- PERSONAJE 3 -->
+
+            <article class="member-card">
+
+                <div class="member-header">
+
+                    <span class="member-number">
+                        Z-003
+                    </span>
+
+                    <span class="member-status">
+                        ACTIVO
+                    </span>
+
+                </div>
+
+
+                <div class="member-info">
+
+                    <h2>PERSONAJE</h2>
+
+                    <p class="member-role">
+                        MIEMBRO DE BRIGADA Z
+                    </p>
+
+                    <p>
+                        Información biográfica pendiente de registro.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- PERSONAJE 4 -->
+
+            <article class="member-card">
+
+                <div class="member-header">
+
+                    <span class="member-number">
+                        Z-004
+                    </span>
+
+                    <span class="member-status">
+                        ACTIVO
+                    </span>
+
+                </div>
+
+
+                <div class="member-info">
+
+                    <h2>PERSONAJE</h2>
+
+                    <p class="member-role">
+                        MIEMBRO DE BRIGADA Z
+                    </p>
+
+                    <p>
+                        Información biográfica pendiente de registro.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+        </section>
+
+
+        <footer>
+
+            <p>
+                Federación Interuniversal
+            </p>
+
+            <p>
+                REGISTRO DE PERSONAL
+            </p>
+
+        </footer>
+
+
+    </main>
+<script>
+
+let yekoClicks = 0;
+
+const yekoName = document.getElementById("yeko-name");
+
+yekoName.addEventListener("click", function () {
+
+    yekoClicks++;
+
+    if (yekoClicks === 1) {
+
+        yekoName.style.color = "#ff5c5c";
+
+    }
+
+    else if (yekoClicks === 2) {
+
+        yekoName.style.color = "#a66cff";
+
+    }
+
+    else if (yekoClicks === 3) {
+
+        yekoName.style.color = "#45e0d0";
+
+        setTimeout(function () {
+
+            window.location.href = "yeko0001.html";
+
+        }, 700);
+
+    }
+
+});
+
+</script>
+</body>
+
+</html>
